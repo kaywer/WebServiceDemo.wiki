@@ -1,1 +1,1 @@
-作为此WebServiceDemo的基础包，通过mvn install打包进本地maven仓库，在Server和Client中dependency。
+#
